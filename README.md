@@ -1,7 +1,8 @@
-# PuzzleCam — Gesture Capture
-**© 2026 aiwithunnati — all rights reserved**
+# GesturePuzzleCam — Gesture Capture 📸🧩
 
-A hand-gesture controlled photobooth puzzle game that runs entirely in your browser. No installation, no backend, no frameworks. Just your hands and a webcam.
+A hand-gesture controlled photobooth puzzle game that runs entirely
+in the browser. Use your hands to capture a photo, solve the puzzle,
+and create a polaroid-style photo strip.
 
 ---
 
@@ -16,9 +17,10 @@ Built with vanilla JavaScript, MediaPipe hand tracking, and the Web Audio API. N
 ## how to run it
 
 **1. clone the repo**
+
 ```bash
-git clone https://github.com/Unnati-23/puzzlecam.git
-cd puzzlecam
+git clone https://github.com/riya715/GesturePuzzleCam.git
+cd GesturePuzzleCam
 ```
 
 **2. open in VS Code and click Go Live**
@@ -26,9 +28,11 @@ cd puzzlecam
 Install the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension by Ritwick Dey if you don't have it. Then click **Go Live** in the bottom right corner.
 
 **3. open in Chrome or Edge**
+
 ```
 http://localhost:5500
 ```
+
 Allow camera access when the browser asks.
 
 > needs internet on first load to download the MediaPipe hand model (~10MB). after that it works offline.
@@ -37,15 +41,16 @@ Allow camera access when the browser asks.
 
 ## how to play
 
-| gesture | what it does |
-|---|---|
-| raise both hands | camera starts tracking your hands |
-| pinch both hands together | defines the photo frame and starts 3 second countdown |
-| one hand pinch on a piece | drag that puzzle piece |
-| drop piece near correct spot | it snaps in automatically |
-| closed fist (hold) | saves completed puzzle / resets board |
+| gesture                      | what it does                                          |
+| ---------------------------- | ----------------------------------------------------- |
+| raise both hands             | camera starts tracking your hands                     |
+| pinch both hands together    | defines the photo frame and starts 3 second countdown |
+| one hand pinch on a piece    | drag that puzzle piece                                |
+| drop piece near correct spot | it snaps in automatically                             |
+| closed fist (hold)           | saves completed puzzle / resets board                 |
 
 **the full flow:**
+
 1. hold both hands up — the space between your index fingers becomes your camera frame
 2. pinch both hands → 3 second countdown → flash → photo captured in B&W
 3. solve the 3x3 puzzle by dragging pieces with a pinch gesture
@@ -78,18 +83,12 @@ Allow camera access when the browser asks.
 
 ## browser support
 
-| browser | support |
-|---|---|
-| Chrome / Edge | recommended |
-| Firefox | works |
-| Safari | limited |
-| mobile | not recommended |
-
----
-
-## tag me!
-
-if you try this i would genuinely love to see your photobooth strip. tag me **@aiwithunnati** — have fun with it!
+| browser       | support         |
+| ------------- | --------------- |
+| Chrome / Edge | recommended     |
+| Firefox       | works           |
+| Safari        | limited         |
+| mobile        | not recommended |
 
 ---
 

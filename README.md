@@ -12,6 +12,14 @@ You use your hands as a camera frame, pinch to take a photo, solve a puzzle with
 
 Built with vanilla JavaScript, MediaPipe hand tracking, and the Web Audio API. No React. No npm. Nothing to install.
 
+## 🎮 Live Demo
+
+👉 [Try GesturePuzzleCam](https://riya715.github.io/GesturePuzzleCam/)
+
+> **Recommended:** Use Chrome or Edge and allow camera access.
+
+---
+
 ---
 
 ## how to run it
@@ -91,6 +99,12 @@ Allow camera access when the browser asks.
 | mobile        | not recommended |
 
 ---
+
+👩‍💻 Author
+
+Riya Kumari
+
+GitHub: @riya715
 
 ## license
 
